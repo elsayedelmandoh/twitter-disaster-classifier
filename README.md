@@ -1,5 +1,11 @@
 # Disaster Tweet Classification
 
+## Figure
+
+![Naive Bayes confusion matrix](docs/images/fig-disaster-tweets-nb-confusion.png)
+
+*The notebook's confusion matrix for the tuned TF-IDF and Naive Bayes pipeline on the validation split: 700 and 787 correct, 157 and 93 wrong.*
+
 ## Table of Contents
 
 - [Project Overview](#project-overview)
