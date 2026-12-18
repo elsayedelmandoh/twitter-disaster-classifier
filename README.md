@@ -1,5 +1,8 @@
 # Disaster Tweet Classification
 
+> **Model on Hugging Face:** [elsayedelmandoh/twitter-disaster-classifier](https://huggingface.co/elsayedelmandoh/twitter-disaster-classifier) - the trained Keras LSTM, a model card with the run's accuracy and F1, and the exact preprocessing the weights expect.
+
+
 ## Figure
 
 ![Naive Bayes confusion matrix](docs/images/fig-disaster-tweets-nb-confusion.png)
