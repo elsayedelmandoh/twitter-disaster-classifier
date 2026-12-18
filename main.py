@@ -1,3 +1,5 @@
+import os
+
 import streamlit as st
 import pandas as pd
 from nltk.tokenize import word_tokenize
@@ -19,7 +21,7 @@ model_nb = joblib.load('model_nb.pkl')
 model_lstm = load_model("model_lstm.h5")
 
 # Load Hugging Face model
-API_TOKEN = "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"
+API_TOKEN = os.environ.get("HF_API_TOKEN", "")
 model_url = "distilbert-base-uncased-finetuned-sst-2-english"
 
 # Function to preprocess text
@@ -51,6 +53,8 @@ def preprocessing_data(texts):
 # Function to query Hugging Face model
 def query(prompt, model_url):
     API_URL = f"https://api-inference.huggingface.co/models/{model_url}"
+    if not API_TOKEN:
+        raise RuntimeError("set the HF_API_TOKEN environment variable to query Hugging Face")
     headers = {"Authorization": f"Bearer {API_TOKEN}"}
     payload = {"inputs": prompt}
     response = requests.post(API_URL, headers=headers, json=payload)
