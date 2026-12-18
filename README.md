@@ -9,6 +9,7 @@
 ## Table of Contents
 
 - [Project Overview](#project-overview)
+- [Kaggle Notebook](#kaggle-notebook)
 - [Data](#data)
 - [Data Exploration](#data-exploration)
 - [Data Preparation](#data-preparation)
@@ -24,6 +25,10 @@
 
 Developed a sentiment analysis pipeline to classify disaster tweets, utilizing NLTK for text preprocessing and TF-IDF for feature extraction. Implemented a Naive Bayes classifier, targeting approximately 85% accuracy. Additionally, trained a deep learning LSTM model, achieving an accuracy of 85% on the tweets.
 
+
+## Kaggle Notebook
+
+Kaggle notebook: [twitter-disaster-tfidf-vs-lstm](https://www.kaggle.com/code/elsayedelmandoh/twitter-disaster-tfidf-vs-lstm) - both models retrained from the raw CSVs in a fresh Kaggle run, with accuracy, precision, recall and F1 for each.
 
 ## Data
 
