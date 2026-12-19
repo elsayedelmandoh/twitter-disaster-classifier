@@ -33,6 +33,8 @@ Developed a sentiment analysis pipeline to classify disaster tweets, utilizing N
 
 Kaggle notebook: [twitter-disaster-tfidf-vs-lstm](https://www.kaggle.com/code/elsayedelmandoh/twitter-disaster-tfidf-vs-lstm) - both models retrained from the raw CSVs in a fresh Kaggle run, with accuracy, precision, recall and F1 for each.
 
+Weights & Biases: [twitter-disaster-tfidf-vs-lstm](https://forge.coreweave.com/wandb/elsayedelmandoh7/twitter-disaster-tfidf-vs-lstm) - the logged run.
+
 ## Data
 
 The dataset used for this project is sourced from [Kaggle](https://www.kaggle.com/competitions/nlp-getting-started/data). It consists of labeled tweets with information about whether they are related to a disaster or not.
